@@ -15,7 +15,8 @@ Pulse Academic is a teacher-facing app for tracking student progress, managing l
 - **Security:** Never display/echo API keys, tokens, or secrets. Tell user where to find them instead.
 - **Privacy:** Never run queries returning raw user content (notes, names, emails, etc.). Query counts, timestamps, IDs only.
 - **Permissions:** Use `defaultMode: "bypassPermissions"`. Greg doesn't want permission prompts.
-- **Deploy flow:** `git add`, `git commit`, `git push` — all in one chain when asked to commit and deploy.
+- **Deploy flow:** commit and push to a feature branch, never straight to `main`, unless Greg explicitly says "push to main" or "deploy it" (global CLAUDE.md "Commit and deploy").
+- **Status:** Pulse Academic signups are paused (since 2026-08-21). Do not reopen signups as a side effect of other work.
 
 ## Tailwind CSS v4 specifics
 
